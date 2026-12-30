@@ -98,4 +98,7 @@ python -m pytest
 ## Author
 
 Vishal Thakur  
-B.Tech CSE, Delhi Technical Campus, Greater Noida
+
+## Dashboard
+
+![LoanGuard dashboard](Img/dashboard.png)
