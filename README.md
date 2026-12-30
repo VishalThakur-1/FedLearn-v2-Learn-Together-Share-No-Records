@@ -101,4 +101,4 @@ Vishal Thakur
 
 ## Dashboard
 
-![LoanGuard dashboard](Img/dashboard.png)
+![FedLearn Dashboard](Img/Dashboard.png)
